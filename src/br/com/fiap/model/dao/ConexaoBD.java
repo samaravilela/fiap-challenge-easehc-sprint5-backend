@@ -12,8 +12,8 @@ import java.sql.SQLException;
  */
 public class ConexaoBD {
     private static final String URL = "jdbc:oracle:thin:@oracle.fiap.com.br:1521:ORCL";
-    private static final String USUARIO = "rm566133";
-    private static final String SENHA = "280201";
+    private static final String USUARIO = System.getenv("DB_USERNAME");
+    private static final String SENHA = System.getenv("DB_PASSWORD");
 
     private static Connection conexao;
 
